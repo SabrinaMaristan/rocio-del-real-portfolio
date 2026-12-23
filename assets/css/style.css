@@ -1,0 +1,199 @@
+/* style.css — Ro
+   Primero los estilos comunes; al final los de esta página (colores y detalles). */
+
+/* =====================================================================
+   ESTILOS COMUNES
+   ===================================================================== */
+
+/* base.css — estilos compartidos por todas las versiones.
+   Cada página cambia los colores redefiniendo las variables de :root. */
+
+:root
+{
+  --fondo: #0a2e52;
+  --hondo: #0a2538;
+  --crema: #f6edd3;
+  --acento: #ffb454;
+  --sombra: rgba(0, 25, 50, .6);
+  --alto: 100svh;
+  --fs: "Fraunces", Georgia, serif;
+  --sans: "Figtree", system-ui, sans-serif;
+}
+
+*
+{
+  box-sizing: border-box;
+}
+
+html
+{
+  scroll-behavior: smooth;
+}
+
+body
+{
+  margin: 0;
+  background: var(--hondo);
+  color: var(--crema);
+  font-family: var(--sans);
+  line-height: 1.6;
+}
+
+.hero
+{
+  position: relative;
+  height: 100vh;
+  height: var(--alto);
+  overflow: hidden;
+  background: var(--fondo);
+}
+
+#lienzo
+{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+nav
+{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 1.6rem;
+  justify-content: flex-end;
+  padding: calc(env(safe-area-inset-top, 0px) + 1.25rem) 5vw 0;
+}
+
+a
+{
+  color: inherit;
+  text-decoration: none;
+}
+
+nav a
+{
+  text-shadow: 0 1px 8px var(--sombra);
+}
+
+a:hover
+{
+  color: var(--acento);
+}
+
+a:focus-visible
+{
+  outline: 2px solid var(--acento);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* pointer-events: none deja pasar los clics a lo que hay detrás del texto */
+.title
+{
+  position: absolute;
+  left: 5vw;
+  right: 5vw;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 11vh);
+  pointer-events: none;
+}
+
+h1
+{
+  margin: 0;
+  font: 300 clamp(3.2rem, 12vw, 9rem)/.92 var(--fs);
+  letter-spacing: -.035em;
+  text-shadow: 0 4px 40px var(--sombra);
+}
+
+.title p
+{
+  margin: 1rem 0 0;
+  font: italic 300 clamp(1.1rem, 2.6vw, 1.6rem)/1.3 var(--fs);
+  text-shadow: 0 2px 14px var(--sombra);
+}
+
+.hint
+{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 1.2rem);
+  text-align: center;
+  font-size: .9rem;
+  opacity: .8;
+  pointer-events: none;
+  transition: opacity .6s;
+}
+
+.hint.off
+{
+  opacity: 0;
+}
+
+section.c
+{
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 0;
+}
+
+h2
+{
+  font: 300 clamp(2rem, 5vw, 3rem)/1.1 var(--fs);
+  margin: 0 0 1.5rem;
+}
+
+.row
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--crema) 20%, transparent);
+}
+
+.row b
+{
+  font: 500 1.15rem var(--fs);
+}
+
+.row span
+{
+  opacity: .7;
+}
+
+.mail
+{
+  font: italic 300 clamp(1.4rem, 4vw, 2.1rem) var(--fs);
+  border-bottom: 1px solid var(--acento);
+}
+
+/* =====================================================================
+   ESTA PÁGINA
+   ===================================================================== */
+
+:root
+{
+  --fondo: #0b0a24;
+  --hondo: #0d0b2a;
+  --acento: #b9a6ff;
+}
+
+/* Menos espacio bajo el nombre (en el celular el texto de ayuda ocupa dos líneas). */
+.title
+{
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 3rem);
+}
+
+@media (max-width: 700px)
+{
+  .title
+  {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 5rem);
+  }
+}

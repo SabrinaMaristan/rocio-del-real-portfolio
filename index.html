@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ro · Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <section class="hero">
+    <canvas id="lienzo" aria-hidden="true"></canvas>
+    <nav>
+      <a href="#proyectos" data-i18n="nav1">proyectos</a>
+      <a href="#sobre-mi" data-i18n="nav2">sobre mí</a>
+      <a href="#contacto" data-i18n="nav3">contacto</a>
+    </nav>
+    <div class="title">
+      <h1>Ro</h1>
+    </div>
+    <span class="hint" data-i18n="hint">Acerca el cursor a una constelación para dibujarla. Toca una para ver los proyectos.</span>
+  </section>
+
+  <section class="c" id="proyectos">
+    <h2 data-i18n="h_proy">Proyectos</h2>
+    <div class="row"><div><b data-i18n="p1">Proyecto uno</b><br><span data-i18n="linea">Una línea sobre qué es y qué hiciste.</span></div><span>2026</span></div>
+    <div class="row"><div><b data-i18n="p2">Proyecto dos</b><br><span data-i18n="linea">Una línea sobre qué es y qué hiciste.</span></div><span>2025</span></div>
+    <div class="row"><div><b data-i18n="p3">Proyecto tres</b><br><span data-i18n="linea">Una línea sobre qué es y qué hiciste.</span></div><span>2025</span></div>
+  </section>
+  <section class="c" id="sobre-mi">
+    <h2 data-i18n="h_sobre">Sobre mí</h2>
+    <p data-i18n="sobre">Escribe aquí dos o tres frases sobre quién eres y qué te gusta crear.</p>
+  </section>
+  <section class="c" id="contacto" style="padding-bottom: 7rem">
+    <h2 data-i18n="h_cont">Contacto</h2>
+    <a class="mail" href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a>
+  </section>
+  <script src="assets/js/constelaciones-datos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
